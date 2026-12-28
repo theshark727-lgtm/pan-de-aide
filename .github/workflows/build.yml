@@ -33,8 +33,7 @@ jobs:
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
 
       - name: Unzip Android project
-        run: unzip -o Pan_de_Aide_Proyecto_Android.zip
-
+        run: unzip -o *.zip
       - name: Build APK
         run: gradle --no-daemon -p PanDeAideAndroid :app:assembleDebug
 
