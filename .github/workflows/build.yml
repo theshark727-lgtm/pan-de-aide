@@ -22,7 +22,7 @@ jobs:
       - name: Find corrected ZIP
         id: project
         run: |
-          ZIP_FILE=$(find . -maxdepth 1 -type f -iname '*corregido*.zip' | head -n 1)
+          ZIP_FILE=$(find . -maxdepth 1 -type f -iname '*CORREGIDO_v2*.zip' | head -n 1)
 
           if [ -z "$ZIP_FILE" ]; then
             echo "No se encontró el ZIP corregido."
